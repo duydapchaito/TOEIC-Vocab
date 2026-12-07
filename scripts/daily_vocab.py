@@ -66,6 +66,7 @@ added = 0
 for item in new_words:
     w = item.get("word", "").strip()
     if w and w.lower() not in existing_words:
+        item["word"] = w[0].upper() + w[1:]
         item["addedDate"] = today_vn
         vocab_list.append(item)
         existing_words.add(w.lower())
