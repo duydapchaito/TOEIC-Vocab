@@ -35,6 +35,8 @@ if already_updated and not FORCE_RUN:
 for item in vocab_list:
     if "word" in item:
         item["word"] = cap_first(item["word"])
+    if "meaning" in item:
+        item["meaning"] = cap_first(item["meaning"])
 
 existing_words = {item["word"].lower() for item in vocab_list}
 
@@ -83,6 +85,7 @@ for item in new_words:
     w = cap_first(item.get("word", ""))
     if w and w.lower() not in existing_words:
         item["word"] = w
+        item["meaning"] = cap_first(item.get("meaning", ""))
         item["addedDate"] = today_vn
         vocab_list.append(item)
         existing_words.add(w.lower())
