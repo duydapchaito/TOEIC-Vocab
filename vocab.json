@@ -1,6 +1,6 @@
 [
   {
-    "word": "allocate",
+    "word": "Allocate",
     "ipa": "/ˈæl.ə.keɪt/",
     "pos": "v",
     "meaning": "Phân bổ (ngân sách, nguồn lực)",
@@ -9,7 +9,7 @@
     "addedDate": "2026-12-07"
   },
   {
-    "word": "implement",
+    "word": "Implement",
     "ipa": "/ˈɪm.plɪ.ment/",
     "pos": "v",
     "meaning": "Thực thi, áp dụng",
@@ -18,7 +18,7 @@
     "addedDate": "2026-12-07"
   },
   {
-    "word": "negotiate",
+    "word": "Negotiate",
     "ipa": "/nəˈɡəʊ.ʃi.eɪt/",
     "pos": "v",
     "meaning": "Đàm phán, thương lượng",
@@ -27,7 +27,7 @@
     "addedDate": "2026-12-07"
   },
   {
-    "word": "invoice",
+    "word": "Invoice",
     "ipa": "/ˈɪn.vɔɪs/",
     "pos": "n",
     "meaning": "Hóa đơn thanh toán",
@@ -36,7 +36,7 @@
     "addedDate": "2026-12-07"
   },
   {
-    "word": "procedure",
+    "word": "Procedure",
     "ipa": "/prəˈsiː.dʒər/",
     "pos": "n",
     "meaning": "Quy trình, thủ tục",
@@ -45,7 +45,7 @@
     "addedDate": "2026-12-07"
   },
   {
-    "word": "vendor",
+    "word": "Vendor",
     "ipa": "/ˈven.dər/",
     "pos": "n",
     "meaning": "Nhà cung cấp, người bán",
@@ -96,6 +96,51 @@
     "meaning": "Hiệu quả",
     "example": "Using automated software has made our inventory management much more efficient.",
     "topic": "Operations",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Relocate",
+    "ipa": "/ˌriːloʊˈkeɪt/",
+    "pos": "v",
+    "meaning": "di dời, chuyển địa điểm",
+    "example": "The company plans to relocate its main office to Chicago next year.",
+    "topic": "Operations",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Compliance",
+    "ipa": "/kəmˈplaɪəns/",
+    "pos": "n",
+    "meaning": "sự tuân thủ",
+    "example": "All factory operations must be conducted in compliance with safety regulations.",
+    "topic": "Operations",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Proposal",
+    "ipa": "/prəˈpoʊzl/",
+    "pos": "n",
+    "meaning": "bản đề xuất",
+    "example": "The marketing team submitted a proposal to expand our social media presence.",
+    "topic": "Business",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Expedite",
+    "ipa": "/ˈekspədaɪt/",
+    "pos": "v",
+    "meaning": "xúc tiến, đẩy nhanh",
+    "example": "You can pay an additional fee to expedite the delivery of your order.",
+    "topic": "Operations",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Reimburse",
+    "ipa": "/ˌriːɪmˈbɜːrs/",
+    "pos": "v",
+    "meaning": "hoàn tiền, bồi hoàn",
+    "example": "The company will reimburse employees for travel expenses incurred during business trips.",
+    "topic": "Finance",
     "addedDate": "2026-12-09"
   }
 ]
