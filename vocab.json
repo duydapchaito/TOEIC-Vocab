@@ -52,5 +52,50 @@
     "example": "We selected a new vendor to supply our office equipment.",
     "topic": "Business",
     "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Collaborate",
+    "ipa": "/kəˈlæb.ə.reɪt/",
+    "pos": "v",
+    "meaning": "hợp tác",
+    "example": "The marketing team will collaborate with the design department on the new campaign.",
+    "topic": "Business",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Revenue",
+    "ipa": "/ˈrev.ə.njuː/",
+    "pos": "n",
+    "meaning": "doanh thu",
+    "example": "The company reported a 15 percent increase in annual revenue.",
+    "topic": "Finance",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Maintenance",
+    "ipa": "/ˈmeɪn.tən.əns/",
+    "pos": "n",
+    "meaning": "sự bảo trì",
+    "example": "Routine maintenance is required to keep the office equipment running smoothly.",
+    "topic": "Operations",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Specification",
+    "ipa": "/ˌspes.ɪ.fɪˈkeɪ.ʃən/",
+    "pos": "n",
+    "meaning": "thông số kỹ thuật",
+    "example": "The software update meets all the technical specifications requested by the client.",
+    "topic": "Tech",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Efficient",
+    "ipa": "/ɪˈfɪʃ.ənt/",
+    "pos": "adj",
+    "meaning": "hiệu quả",
+    "example": "Using automated software has made our inventory management much more efficient.",
+    "topic": "Operations",
+    "addedDate": "2026-12-09"
   }
 ]
