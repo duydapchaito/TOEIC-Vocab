@@ -142,5 +142,50 @@
     "example": "The company will reimburse employees for travel expenses incurred during business trips.",
     "topic": "Finance",
     "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Agenda",
+    "ipa": "/əˈdʒen.də/",
+    "pos": "n",
+    "meaning": "Chương trình nghị sự",
+    "example": "Please review the agenda before attending tomorrow's staff meeting.",
+    "topic": "Operations",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Inventory",
+    "ipa": "/ˈɪn.vən.tɔː.ri/",
+    "pos": "n",
+    "meaning": "Hàng tồn kho",
+    "example": "The store manager conducts a physical inventory check at the end of every month.",
+    "topic": "Operations",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Eligible",
+    "ipa": "/ˈel.ɪ.dʒə.bəl/",
+    "pos": "adj",
+    "meaning": "Đủ điều kiện",
+    "example": "Full-time employees are eligible for company-sponsored health insurance after three months.",
+    "topic": "Business",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Payroll",
+    "ipa": "/ˈpeɪ.roʊl/",
+    "pos": "n",
+    "meaning": "Bảng lương",
+    "example": "All salary adjustments must be submitted to human resources before payroll is finalized.",
+    "topic": "Finance",
+    "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Authorize",
+    "ipa": "/ˈɑː.θə.raɪz/",
+    "pos": "v",
+    "meaning": "Ủy quyền, cấp phép",
+    "example": "Only the department head can authorize travel expenses over five hundred dollars.",
+    "topic": "Operations",
+    "addedDate": "2026-12-09"
   }
 ]
