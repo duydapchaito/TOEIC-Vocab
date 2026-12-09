@@ -41,11 +41,6 @@
       border-radius: 9999px;
     }
     ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.55); }
-    
-    .vocab-meaning::first-letter,
-    .fc-meaning::first-letter {
-      text-transform: uppercase;
-    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-[#0b0f19] dark:text-slate-100 min-h-screen flex flex-col font-sans transition-colors duration-200 selection:bg-indigo-500 selection:text-white">
@@ -617,65 +612,7 @@
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
   <script>
     // =========================================================================
-    // 1. BỘ 45 TỪ VỰNG TOEIC B1-B2 MẶC ĐỊNH (DỮ LIỆU NỀN)
-    // =========================================================================
-    const BUILTIN_WORDS = [
-      // --- Business (12 từ) ---
-      { word: 'negotiate', pos: 'v', ipa: '/nɪˈɡəʊ.ʃi.eɪt/', meaning: 'Đàm phán, thương lượng', example: 'The two companies will negotiate the terms of the contract next week.', topic: 'Business' },
-      { word: 'agreement', pos: 'n', ipa: '/əˈɡriː.mənt/', meaning: 'Hợp đồng, sự thỏa thuận', example: 'Both parties signed the final agreement after hours of discussion.', topic: 'Business' },
-      { word: 'clause', pos: 'n', ipa: '/klɔːz/', meaning: 'Điều khoản (hợp đồng)', example: 'Please review the confidentiality clause carefully before signing.', topic: 'Business' },
-      { word: 'comply', pos: 'v', ipa: '/kəmˈplaɪ/', meaning: 'Tuân thủ, chấp hành', example: 'All suppliers must comply with international safety regulations.', topic: 'Business' },
-      { word: 'terminate', pos: 'v', ipa: '/ˈtɜː.mɪ.neɪt/', meaning: 'Chấm dứt (hợp đồng)', example: 'Either party may terminate the lease with thirty days written notice.', topic: 'Business' },
-      { word: 'obligation', pos: 'n', ipa: '/ˌɒb.lɪˈɡeɪ.ʃən/', meaning: 'Nghĩa vụ, bổn phận', example: 'We have a legal obligation to protect our customers personal data.', topic: 'Business' },
-      { word: 'proposal', pos: 'n', ipa: '/prəˈpəʊ.zəl/', meaning: 'Bản đề xuất, kiến nghị', example: 'The board of directors approved our budget proposal for the new branch.', topic: 'Business' },
-      { word: 'mutually', pos: 'adv', ipa: '/ˈmjuː.tʃu.ə.li/', meaning: 'Lẫn nhau, cùng có lợi', example: 'We hope to reach a mutually beneficial partnership this quarter.', topic: 'Business' },
-      { word: 'renew', pos: 'v', ipa: '/rɪˈnjuː/', meaning: 'Gia hạn, làm mới', example: 'Clients can renew their annual subscription directly on our website.', topic: 'Business' },
-      { word: 'warranty', pos: 'n', ipa: '/ˈwɒr.ən.ti/', meaning: 'Giấy bảo hành', example: 'This laptop comes with a two-year warranty covering hardware defects.', topic: 'Business' },
-      { word: 'recruit', pos: 'v', ipa: '/rɪˈkruːt/', meaning: 'Tuyển dụng', example: 'The HR department plans to recruit ten software engineers this month.', topic: 'Business' },
-      { word: 'delegate', pos: 'v', ipa: '/ˈdel.ɪ.ɡeɪt/', meaning: 'Ủy quyền, giao phó', example: 'Good managers know how to delegate tasks effectively to their team.', topic: 'Business' },
-
-      // --- Finance (11 từ) ---
-      { word: 'revenue', pos: 'n', ipa: '/ˈrev.ən.juː/', meaning: 'Doanh thu', example: 'Annual revenue increased by twenty percent following the new campaign.', topic: 'Finance' },
-      { word: 'reimburse', pos: 'v', ipa: '/ˌriː.ɪmˈbɜːs/', meaning: 'Hoàn trả, bồi hoàn chi phí', example: 'The company will reimburse employees for approved business travel.', topic: 'Finance' },
-      { word: 'forecast', pos: 'n', ipa: '/ˈfɔː.kɑːst/', meaning: 'Dự báo, sự dự đoán', example: 'According to our sales forecast, demand will peak in December.', topic: 'Finance' },
-      { word: 'allocate', pos: 'v', ipa: '/ˈæl.ə.keɪt/', meaning: 'Phân bổ (ngân sách, nguồn lực)', example: 'Management decided to allocate more funds to research and development.', topic: 'Finance' },
-      { word: 'invoice', pos: 'n', ipa: '/ˈɪn.vɔɪs/', meaning: 'Hóa đơn', example: 'Please attach the original invoice when submitting your payment request.', topic: 'Finance' },
-      { word: 'lucrative', pos: 'adj', ipa: '/ˈluː.krə.tɪv/', meaning: 'Sinh lời cao, béo bở', example: 'Expanding into Southeast Asia proved to be a lucrative decision.', topic: 'Finance' },
-      { word: 'fluctuate', pos: 'v', ipa: '/ˈflʌk.tʃu.eɪt/', meaning: 'Dao động, biến động', example: 'Raw material prices tend to fluctuate during the holiday season.', topic: 'Finance' },
-      { word: 'audit', pos: 'n', ipa: '/ˈɔː.dɪt/', meaning: 'Sự kiểm toán', example: 'An independent firm conducts a financial audit of our accounts every spring.', topic: 'Finance' },
-      { word: 'promotional', pos: 'adj', ipa: '/prəˈməʊ.ʃən.əl/', meaning: 'Thuộc về khuyến mãi', example: 'Customers received a promotional discount code for their first order.', topic: 'Finance' },
-      { word: 'competitor', pos: 'n', ipa: '/kəmˈpet.ɪ.tər/', meaning: 'Đối thủ cạnh tranh', example: 'Our main competitor recently lowered its prices to attract buyers.', topic: 'Finance' },
-      { word: 'substantial', pos: 'adj', ipa: '/səbˈstæn.ʃəl/', meaning: 'Đáng kể, lớn lao', example: 'The startup secured a substantial investment from venture capitalists.', topic: 'Finance' },
-
-      // --- Operations (11 từ) ---
-      { word: 'inventory', pos: 'n', ipa: '/ˈɪn.vən.tər.i/', meaning: 'Hàng tồn kho, bảng kiểm kê', example: 'Automated scanners help the warehouse staff track inventory in real time.', topic: 'Operations' },
-      { word: 'streamline', pos: 'v', ipa: '/ˈstriːm.laɪn/', meaning: 'Tinh giản, tối ưu quy trình', example: 'The new app was designed to streamline the customer onboarding process.', topic: 'Operations' },
-      { word: 'maintenance', pos: 'n', ipa: '/ˈmeɪn.tən.əns/', meaning: 'Sự bảo trì, bảo dưỡng', example: 'The server will be offline tonight for scheduled maintenance.', topic: 'Operations' },
-      { word: 'disruption', pos: 'n', ipa: '/dɪsˈrʌp.ʃən/', meaning: 'Sự gián đoạn', example: 'Engineers worked overnight to minimize any disruption to services.', topic: 'Operations' },
-      { word: 'efficiency', pos: 'n', ipa: '/ɪˈfɪʃ.ən.si/', meaning: 'Hiệu suất, tính hiệu quả', example: 'Upgrading the assembly line significantly improved energy efficiency.', topic: 'Operations' },
-      { word: 'inspect', pos: 'v', ipa: '/ɪnˈspekt/', meaning: 'Kiểm tra, thanh tra', example: 'Quality control specialists inspect every batch before shipment.', topic: 'Operations' },
-      { word: 'logistics', pos: 'n', ipa: '/ləˈdʒɪs.tɪks/', meaning: 'Hậu cần, vận tải kho bãi', example: 'Efficient logistics are essential for delivering international orders.', topic: 'Operations' },
-      { word: 'mandatory', pos: 'adj', ipa: '/ˈmæn.də.tər.i/', meaning: 'Bắt buộc', example: 'Attendance at the safety training workshop is mandatory for all staff.', topic: 'Operations' },
-      { word: 'postpone', pos: 'v', ipa: '/pəʊstˈpəʊn/', meaning: 'Trì hoãn, dời lại', example: 'We had to postpone the conference due to severe weather conditions.', topic: 'Operations' },
-      { word: 'agenda', pos: 'n', ipa: '/əˈdʒen.də/', meaning: 'Lịch trình họp, chương trình nghị sự', example: 'Please send me any items to add to tomorrow meeting agenda.', topic: 'Operations' },
-      { word: 'resolve', pos: 'v', ipa: '/rɪˈzɒlv/', meaning: 'Giải quyết (vấn đề)', example: 'Customer support worked quickly to resolve the billing issue.', topic: 'Operations' },
-
-      // --- Tech (11 từ) ---
-      { word: 'implement', pos: 'v', ipa: '/ˈɪm.plɪ.ment/', meaning: 'Triển khai, thực thi', example: 'The IT department will implement a new cloud backup system this weekend.', topic: 'Tech' },
-      { word: 'malfunction', pos: 'n', ipa: '/ˌmælˈfʌŋk.ʃən/', meaning: 'Sự trục trặc, lỗi vận hành', example: 'Production was halted for two hours because of a software malfunction.', topic: 'Tech' },
-      { word: 'compatible', pos: 'adj', ipa: '/kəmˈpæt.ə.bəl/', meaning: 'Tương thích', example: 'Make sure the new driver is compatible with your operating system.', topic: 'Tech' },
-      { word: 'outdated', pos: 'adj', ipa: '/ˌaʊtˈdeɪ.tɪd/', meaning: 'Lỗi thời, cũ kỹ', example: 'Replacing outdated hardware reduced system crashes by eighty percent.', topic: 'Tech' },
-      { word: 'integrate', pos: 'v', ipa: '/ˈɪn.tɪ.ɡreɪt/', meaning: 'Tích hợp', example: 'The team will integrate the payment gateway into the mobile app.', topic: 'Tech' },
-      { word: 'automate', pos: 'v', ipa: '/ˈɔː.tə.meɪt/', meaning: 'Tự động hóa', example: 'Scripts help us automate repetitive testing tasks every night.', topic: 'Tech' },
-      { word: 'encrypted', pos: 'adj', ipa: '/ɪnˈkrɪp.tɪd/', meaning: 'Được mã hóa', example: 'All sensitive user passwords are stored in an encrypted database.', topic: 'Tech' },
-      { word: 'troubleshoot', pos: 'v', ipa: '/ˈtrʌb.əl.ʃuːt/', meaning: 'Gỡ lỗi, xử lý sự cố', example: 'Our engineers are working to troubleshoot the network latency issue.', topic: 'Tech' },
-      { word: 'bandwidth', pos: 'n', ipa: '/ˈbænd.wɪdθ/', meaning: 'Băng thông', example: 'Video streaming requires high bandwidth to avoid buffering.', topic: 'Tech' },
-      { word: 'prototype', pos: 'n', ipa: '/ˈprəʊ.tə.taɪp/', meaning: 'Bản mẫu, nguyên mẫu', example: 'The hardware team presented a working prototype of the new sensor.', topic: 'Tech' },
-      { word: 'scalable', pos: 'adj', ipa: '/ˈskeɪ.lə.bəl/', meaning: 'Có thể mở rộng quy mô', example: 'We need a scalable cloud architecture to handle growing traffic.', topic: 'Tech' }
-    ];
-
-    // =========================================================================
-    // 2. QUẢN LÝ TRẠNG THÁI, THỜI GIAN UTC+7 & LOCALSTORAGE
+    // 1. QUẢN LÝ TRẠNG THÁI, THỜI GIAN UTC+7 & LOCALSTORAGE
     // =========================================================================
     const STORAGE_KEY = 'toeic_devvocab_v2';
 
@@ -797,7 +734,7 @@
     }
 
     // =========================================================================
-    // 3. TỰ ĐỘNG ĐỒNG BỘ vocab.json (GITHUB PAGES READY)
+    // 2. TỰ ĐỘNG ĐỒNG BỘ vocab.json (GITHUB PAGES READY)
     // =========================================================================
     async function syncVocabJson(isManual = false) {
       const dot = document.getElementById('sync-dot');
@@ -825,8 +762,10 @@
             existingMap.set(key, newRec);
             addedCount++;
           } else {
-            // Giữ nguyên SRS, chỉ cập nhật addedDate nếu bản cũ chưa có
+            // Giữ nguyên SRS, đồng bộ lại format chữ hoa/nghĩa chuẩn từ vocab.json
             const ex = existingMap.get(key);
+            ex.word = wText;
+            ex.meaning = String(item.meaning).trim();
             if (!ex.addedDate && item.addedDate) ex.addedDate = item.addedDate;
           }
         });
@@ -857,7 +796,7 @@
     }
 
     // =========================================================================
-    // 4. TIỆN ÍCH CHUNG: FISHER-YATES, THEME, ACCENT, SPEECH, TOAST, DASHBOARD
+    // 3. TIỆN ÍCH CHUNG: FISHER-YATES, THEME, ACCENT, SPEECH, TOAST, DASHBOARD
     // =========================================================================
     /** Xáo trộn mảng chuẩn Fisher-Yates (không lặp, phân bố đều) */
     function fisherYatesShuffle(arr) {
@@ -1008,7 +947,7 @@
     }
 
     // =========================================================================
-    // 5. TAB FLASHCARD SRS 3D (SM-2 ĐƠN GIẢN)
+    // 4. TAB FLASHCARD SRS 3D (SM-2 ĐƠN GIẢN)
     // =========================================================================
     function initFlashcardQueue(includeAll = false) {
       const filter = document.getElementById('fc-topic-filter').value;
@@ -1115,7 +1054,7 @@
     }
 
     // =========================================================================
-    // 6. TAB QUIZ & GÕ TỪ THEO LƯỢT — CHỐNG TRÙNG LẶP TUYỆT ĐỐI
+    // 5. TAB QUIZ & GÕ TỪ THEO LƯỢT — CHỐNG TRÙNG LẶP TUYỆT ĐỐI
     // =========================================================================
     function showQuizSetup() {
       document.getElementById('quiz-setup-view').classList.remove('hidden');
@@ -1432,7 +1371,7 @@
     }
 
     // =========================================================================
-    // 7. TAB KHO TỪ VỰNG & EXPORT / IMPORT JSON
+    // 6. TAB KHO TỪ VỰNG & EXPORT / IMPORT JSON
     // =========================================================================
     function renderWordBank() {
       const query = document.getElementById('bank-search').value.trim().toLowerCase();
@@ -1605,7 +1544,7 @@
     }
 
     // =========================================================================
-    // 8. MODAL MỤC TIÊU & PHÍM TẮT TOÀN CỤC
+    // 7. MODAL MỤC TIÊU & PHÍM TẮT TOÀN CỤC
     // =========================================================================
     function openGoalModal() {
       document.getElementById('input-daily-goal').value = appState.settings.dailyGoal;

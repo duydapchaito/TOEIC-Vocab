@@ -1,5 +1,320 @@
 [
   {
+    "word": "Agreement",
+    "ipa": "/əˈɡriː.mənt/",
+    "pos": "n",
+    "meaning": "Hợp đồng, sự thỏa thuận",
+    "example": "Both parties signed the final agreement after hours of discussion.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Clause",
+    "ipa": "/klɔːz/",
+    "pos": "n",
+    "meaning": "Điều khoản (hợp đồng)",
+    "example": "Please review the confidentiality clause carefully before signing.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Comply",
+    "ipa": "/kəmˈplaɪ/",
+    "pos": "v",
+    "meaning": "Tuân thủ, chấp hành",
+    "example": "All suppliers must comply with international safety regulations.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Terminate",
+    "ipa": "/ˈtɜː.mɪ.neɪt/",
+    "pos": "v",
+    "meaning": "Chấm dứt (hợp đồng)",
+    "example": "Either party may terminate the lease with thirty days written notice.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Obligation",
+    "ipa": "/ˌɒb.lɪˈɡeɪ.ʃən/",
+    "pos": "n",
+    "meaning": "Nghĩa vụ, bổn phận",
+    "example": "We have a legal obligation to protect our customers personal data.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Mutually",
+    "ipa": "/ˈmjuː.tʃu.ə.li/",
+    "pos": "adv",
+    "meaning": "Lẫn nhau, cùng có lợi",
+    "example": "We hope to reach a mutually beneficial partnership this quarter.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Renew",
+    "ipa": "/rɪˈnjuː/",
+    "pos": "v",
+    "meaning": "Gia hạn, làm mới",
+    "example": "Clients can renew their annual subscription directly on our website.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Warranty",
+    "ipa": "/ˈwɒr.ən.ti/",
+    "pos": "n",
+    "meaning": "Giấy bảo hành",
+    "example": "This laptop comes with a two-year warranty covering hardware defects.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Recruit",
+    "ipa": "/rɪˈkruːt/",
+    "pos": "v",
+    "meaning": "Tuyển dụng",
+    "example": "The HR department plans to recruit ten software engineers this month.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Delegate",
+    "ipa": "/ˈdel.ɪ.ɡeɪt/",
+    "pos": "v",
+    "meaning": "Ủy quyền, giao phó",
+    "example": "Good managers know how to delegate tasks effectively to their team.",
+    "topic": "Business",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Forecast",
+    "ipa": "/ˈfɔː.kɑːst/",
+    "pos": "n",
+    "meaning": "Dự báo, sự dự đoán",
+    "example": "According to our sales forecast, demand will peak in December.",
+    "topic": "Finance",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Lucrative",
+    "ipa": "/ˈluː.krə.tɪv/",
+    "pos": "adj",
+    "meaning": "Sinh lời cao, béo bở",
+    "example": "Expanding into Southeast Asia proved to be a lucrative decision.",
+    "topic": "Finance",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Fluctuate",
+    "ipa": "/ˈflʌk.tʃu.eɪt/",
+    "pos": "v",
+    "meaning": "Dao động, biến động",
+    "example": "Raw material prices tend to fluctuate during the holiday season.",
+    "topic": "Finance",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Audit",
+    "ipa": "/ˈɔː.dɪt/",
+    "pos": "n",
+    "meaning": "Sự kiểm toán",
+    "example": "An independent firm conducts a financial audit of our accounts every spring.",
+    "topic": "Finance",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Promotional",
+    "ipa": "/prəˈməʊ.ʃən.əl/",
+    "pos": "adj",
+    "meaning": "Thuộc về khuyến mãi",
+    "example": "Customers received a promotional discount code for their first order.",
+    "topic": "Finance",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Competitor",
+    "ipa": "/kəmˈpet.ɪ.tər/",
+    "pos": "n",
+    "meaning": "Đối thủ cạnh tranh",
+    "example": "Our main competitor recently lowered its prices to attract buyers.",
+    "topic": "Finance",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Substantial",
+    "ipa": "/səbˈstæn.ʃəl/",
+    "pos": "adj",
+    "meaning": "Đáng kể, lớn lao",
+    "example": "The startup secured a substantial investment from venture capitalists.",
+    "topic": "Finance",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Streamline",
+    "ipa": "/ˈstriːm.laɪn/",
+    "pos": "v",
+    "meaning": "Tinh giản, tối ưu quy trình",
+    "example": "The new app was designed to streamline the customer onboarding process.",
+    "topic": "Operations",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Disruption",
+    "ipa": "/dɪsˈrʌp.ʃən/",
+    "pos": "n",
+    "meaning": "Sự gián đoạn",
+    "example": "Engineers worked overnight to minimize any disruption to services.",
+    "topic": "Operations",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Efficiency",
+    "ipa": "/ɪˈfɪʃ.ən.si/",
+    "pos": "n",
+    "meaning": "Hiệu suất, tính hiệu quả",
+    "example": "Upgrading the assembly line significantly improved energy efficiency.",
+    "topic": "Operations",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Inspect",
+    "ipa": "/ɪnˈspekt/",
+    "pos": "v",
+    "meaning": "Kiểm tra, thanh tra",
+    "example": "Quality control specialists inspect every batch before shipment.",
+    "topic": "Operations",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Logistics",
+    "ipa": "/ləˈdʒɪs.tɪks/",
+    "pos": "n",
+    "meaning": "Hậu cần, vận tải kho bãi",
+    "example": "Efficient logistics are essential for delivering international orders.",
+    "topic": "Operations",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Mandatory",
+    "ipa": "/ˈmæn.də.tər.i/",
+    "pos": "adj",
+    "meaning": "Bắt buộc",
+    "example": "Attendance at the safety training workshop is mandatory for all staff.",
+    "topic": "Operations",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Postpone",
+    "ipa": "/pəʊstˈpəʊn/",
+    "pos": "v",
+    "meaning": "Trì hoãn, dời lại",
+    "example": "We had to postpone the conference due to severe weather conditions.",
+    "topic": "Operations",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Resolve",
+    "ipa": "/rɪˈzɒlv/",
+    "pos": "v",
+    "meaning": "Giải quyết (vấn đề)",
+    "example": "Customer support worked quickly to resolve the billing issue.",
+    "topic": "Operations",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Malfunction",
+    "ipa": "/ˌmælˈfʌŋk.ʃən/",
+    "pos": "n",
+    "meaning": "Sự trục trặc, lỗi vận hành",
+    "example": "Production was halted for two hours because of a software malfunction.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Compatible",
+    "ipa": "/kəmˈpæt.ə.bəl/",
+    "pos": "adj",
+    "meaning": "Tương thích",
+    "example": "Make sure the new driver is compatible with your operating system.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Outdated",
+    "ipa": "/ˌaʊtˈdeɪ.tɪd/",
+    "pos": "adj",
+    "meaning": "Lỗi thời, cũ kỹ",
+    "example": "Replacing outdated hardware reduced system crashes by eighty percent.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Integrate",
+    "ipa": "/ˈɪn.tɪ.ɡreɪt/",
+    "pos": "v",
+    "meaning": "Tích hợp",
+    "example": "The team will integrate the payment gateway into the mobile app.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Automate",
+    "ipa": "/ˈɔː.tə.meɪt/",
+    "pos": "v",
+    "meaning": "Tự động hóa",
+    "example": "Scripts help us automate repetitive testing tasks every night.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Encrypted",
+    "ipa": "/ɪnˈkrɪp.tɪd/",
+    "pos": "adj",
+    "meaning": "Được mã hóa",
+    "example": "All sensitive user passwords are stored in an encrypted database.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Troubleshoot",
+    "ipa": "/ˈtrʌb.əl.ʃuːt/",
+    "pos": "v",
+    "meaning": "Gỡ lỗi, xử lý sự cố",
+    "example": "Our engineers are working to troubleshoot the network latency issue.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Bandwidth",
+    "ipa": "/ˈbænd.wɪdθ/",
+    "pos": "n",
+    "meaning": "Băng thông",
+    "example": "Video streaming requires high bandwidth to avoid buffering.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Prototype",
+    "ipa": "/ˈprəʊ.tə.taɪp/",
+    "pos": "n",
+    "meaning": "Bản mẫu, nguyên mẫu",
+    "example": "The hardware team presented a working prototype of the new sensor.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
+    "word": "Scalable",
+    "ipa": "/ˈskeɪ.lə.bəl/",
+    "pos": "adj",
+    "meaning": "Có thể mở rộng quy mô",
+    "example": "We need a scalable cloud architecture to handle growing traffic.",
+    "topic": "Tech",
+    "addedDate": "2026-12-07"
+  },
+  {
     "word": "Allocate",
     "ipa": "/ˈæl.ə.keɪt/",
     "pos": "v",
