@@ -502,5 +502,50 @@
     "example": "Only the department head can authorize travel expenses over five hundred dollars.",
     "topic": "Operations",
     "addedDate": "2026-12-09"
+  },
+  {
+    "word": "Acquire",
+    "ipa": "/əˈkwaɪər/",
+    "pos": "v",
+    "meaning": "Thâu tóm, có được",
+    "example": "The company plans to acquire a local software firm to expand its market share.",
+    "topic": "Business",
+    "addedDate": "2026-12-10"
+  },
+  {
+    "word": "Consolidate",
+    "ipa": "/kənˈsɒlɪdeɪt/",
+    "pos": "v",
+    "meaning": "Hợp nhất, củng cố",
+    "example": "Management decided to consolidate the two regional offices to cut operating costs.",
+    "topic": "Operations",
+    "addedDate": "2026-12-10"
+  },
+  {
+    "word": "Personnel",
+    "ipa": "/ˌpɜːsəˈnel/",
+    "pos": "n",
+    "meaning": "Nhân sự, nhân viên",
+    "example": "All personnel are required to attend the safety training workshop this afternoon.",
+    "topic": "Operations",
+    "addedDate": "2026-12-10"
+  },
+  {
+    "word": "Venture",
+    "ipa": "/ˈventʃər/",
+    "pos": "n",
+    "meaning": "Dự án kinh doanh",
+    "example": "The joint venture between the two telecom giants was officially announced yesterday.",
+    "topic": "Business",
+    "addedDate": "2026-12-10"
+  },
+  {
+    "word": "Deploy",
+    "ipa": "/dɪˈplɔɪ/",
+    "pos": "v",
+    "meaning": "Triển khai",
+    "example": "The IT department will deploy the new software update across all office servers tonight.",
+    "topic": "Tech",
+    "addedDate": "2026-12-10"
   }
 ]
