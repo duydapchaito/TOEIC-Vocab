@@ -547,5 +547,50 @@
     "example": "The IT department will deploy the new software update across all office servers tonight.",
     "topic": "Tech",
     "addedDate": "2026-12-10"
+  },
+  {
+    "word": "Oversee",
+    "ipa": "/ˌoʊvərˈsiː/",
+    "pos": "v",
+    "meaning": "Giám sát",
+    "example": "A senior manager was appointed to oversee the department's transition to the new software.",
+    "topic": "Operations",
+    "addedDate": "2026-12-11"
+  },
+  {
+    "word": "Expenditure",
+    "ipa": "/ɪkˈspendɪtʃər/",
+    "pos": "n",
+    "meaning": "Khoản chi tiêu",
+    "example": "The company must reduce unnecessary expenditure to meet its annual financial targets.",
+    "topic": "Finance",
+    "addedDate": "2026-12-11"
+  },
+  {
+    "word": "Correspondence",
+    "ipa": "/ˌkɔːrəˈspɑːndəns/",
+    "pos": "n",
+    "meaning": "Thư từ, thư tín",
+    "example": "Please forward all official correspondence regarding the lease to our legal team.",
+    "topic": "Business",
+    "addedDate": "2026-12-11"
+  },
+  {
+    "word": "Configuration",
+    "ipa": "/kənˌfɪɡjəˈreɪʃn/",
+    "pos": "n",
+    "meaning": "Cấu hình hệ thống",
+    "example": "The IT technician modified the network configuration to enhance data transfer speeds.",
+    "topic": "Tech",
+    "addedDate": "2026-12-11"
+  },
+  {
+    "word": "Prospective",
+    "ipa": "/prəˈspektɪv/",
+    "pos": "adj",
+    "meaning": "Tiềm năng, có triển vọng",
+    "example": "The sales team prepared a detailed portfolio to impress prospective clients.",
+    "topic": "Business",
+    "addedDate": "2026-12-11"
   }
 ]
