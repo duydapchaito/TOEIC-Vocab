@@ -592,5 +592,50 @@
     "example": "The sales team prepared a detailed portfolio to impress prospective clients.",
     "topic": "Business",
     "addedDate": "2026-12-11"
+  },
+  {
+    "word": "Supplier",
+    "ipa": "/səˈplaɪər/",
+    "pos": "n",
+    "meaning": "Nhà cung cấp",
+    "example": "The company decided to switch to a local supplier to reduce shipping costs.",
+    "topic": "Operations",
+    "addedDate": "2026-12-12"
+  },
+  {
+    "word": "Itinerary",
+    "ipa": "/aɪˈtɪnərəri/",
+    "pos": "n",
+    "meaning": "Lịch trình chuyến đi",
+    "example": "The administrative assistant prepared a detailed itinerary for the director's overseas trip.",
+    "topic": "Business",
+    "addedDate": "2026-12-12"
+  },
+  {
+    "word": "Amend",
+    "ipa": "/əˈmend/",
+    "pos": "v",
+    "meaning": "Sửa đổi, điều chỉnh",
+    "example": "The legal department advised us to amend the terms of the agreement before signing.",
+    "topic": "Business",
+    "addedDate": "2026-12-12"
+  },
+  {
+    "word": "Discrepancy",
+    "ipa": "/dɪˈskrepənsi/",
+    "pos": "n",
+    "meaning": "Sự sai lệch, sự khác biệt",
+    "example": "The accountant noticed a small discrepancy between the receipts and the ledger statement.",
+    "topic": "Finance",
+    "addedDate": "2026-12-12"
+  },
+  {
+    "word": "Upgrade",
+    "ipa": "/ʌpˈɡreɪd/",
+    "pos": "v",
+    "meaning": "Nâng cấp",
+    "example": "The IT team plans to upgrade all office workstations this weekend.",
+    "topic": "Tech",
+    "addedDate": "2026-12-12"
   }
 ]
