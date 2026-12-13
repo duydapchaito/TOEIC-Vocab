@@ -637,5 +637,50 @@
     "example": "The IT team plans to upgrade all office workstations this weekend.",
     "topic": "Tech",
     "addedDate": "2026-12-12"
+  },
+  {
+    "word": "Appraisal",
+    "ipa": "/əˈpreɪ.zəl/",
+    "pos": "n",
+    "meaning": "Sự đánh giá, thẩm định",
+    "example": "The annual performance appraisal is scheduled for next Tuesday morning.",
+    "topic": "Business",
+    "addedDate": "2026-12-13"
+  },
+  {
+    "word": "Quota",
+    "ipa": "/ˈkwoʊ.t̬ə/",
+    "pos": "n",
+    "meaning": "Chỉ tiêu, hạn ngạch",
+    "example": "The regional sales team exceeded their quarterly quota by fifteen percent.",
+    "topic": "Finance",
+    "addedDate": "2026-12-13"
+  },
+  {
+    "word": "Confidential",
+    "ipa": "/ˌkɑːn.fəˈden.ʃəl/",
+    "pos": "adj",
+    "meaning": "Bảo mật, tuyệt mật",
+    "example": "Please keep this client information strictly confidential until the official press release.",
+    "topic": "Business",
+    "addedDate": "2026-12-13"
+  },
+  {
+    "word": "Facilitate",
+    "ipa": "/fəˈsɪl.ə.teɪt/",
+    "pos": "v",
+    "meaning": "Tạo điều kiện, hỗ trợ",
+    "example": "The new project management software will facilitate communication among remote teams.",
+    "topic": "Tech",
+    "addedDate": "2026-12-13"
+  },
+  {
+    "word": "Retention",
+    "ipa": "/rɪˈten.ʃən/",
+    "pos": "n",
+    "meaning": "Sự duy trì, giữ chân",
+    "example": "Management introduced flexible working hours to improve employee retention rates.",
+    "topic": "Operations",
+    "addedDate": "2026-12-13"
   }
 ]
