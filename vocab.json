@@ -682,5 +682,50 @@
     "example": "Management introduced flexible working hours to improve employee retention rates.",
     "topic": "Operations",
     "addedDate": "2026-12-13"
+  },
+  {
+    "word": "Compensation",
+    "ipa": "/ˌkɑːm.pənˈseɪ.ʃən/",
+    "pos": "n",
+    "meaning": "Tiền thù lao, sự bồi thường",
+    "example": "The company offers a competitive compensation package to attract top talent.",
+    "topic": "Business",
+    "addedDate": "2026-12-15"
+  },
+  {
+    "word": "Merger",
+    "ipa": "/ˈmɝː.dʒɚ/",
+    "pos": "n",
+    "meaning": "Sự sáp nhập",
+    "example": "The board of directors unanimously approved the merger between the two tech firms.",
+    "topic": "Finance",
+    "addedDate": "2026-12-15"
+  },
+  {
+    "word": "Execute",
+    "ipa": "/ˈek.sə.kjuːt/",
+    "pos": "v",
+    "meaning": "Thực hiện, thi hành",
+    "example": "The project team will execute the new marketing strategy starting next quarter.",
+    "topic": "Operations",
+    "addedDate": "2026-12-15"
+  },
+  {
+    "word": "Subsidiary",
+    "ipa": "/səbˈsɪd.i.er.i/",
+    "pos": "n",
+    "meaning": "Công ty con",
+    "example": "The corporation expanded its presence in Asia by opening a new subsidiary in Tokyo.",
+    "topic": "Business",
+    "addedDate": "2026-12-15"
+  },
+  {
+    "word": "Initiative",
+    "ipa": "/ɪˈnɪʃ.ə.t̬ɪv/",
+    "pos": "n",
+    "meaning": "Sáng kiến, kế hoạch mới",
+    "example": "The CEO launched a new sustainability initiative to reduce energy consumption in all offices.",
+    "topic": "Operations",
+    "addedDate": "2026-12-15"
   }
 ]
