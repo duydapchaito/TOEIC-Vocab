@@ -727,5 +727,50 @@
     "example": "The CEO launched a new sustainability initiative to reduce energy consumption in all offices.",
     "topic": "Operations",
     "addedDate": "2026-12-15"
+  },
+  {
+    "word": "Incentive",
+    "ipa": "/ɪnˈsentɪv/",
+    "pos": "n",
+    "meaning": "Sự khuyến khích, động lực",
+    "example": "The company offers a cash incentive to employees who exceed their quarterly sales targets.",
+    "topic": "Business",
+    "addedDate": "2026-12-16"
+  },
+  {
+    "word": "Protocol",
+    "ipa": "/ˈprəʊtəkɒl/",
+    "pos": "n",
+    "meaning": "Quy trình, giao thức",
+    "example": "All IT personnel must follow the strict security protocol when updating server software.",
+    "topic": "Tech",
+    "addedDate": "2026-12-16"
+  },
+  {
+    "word": "Commence",
+    "ipa": "/kəˈmens/",
+    "pos": "v",
+    "meaning": "Bắt đầu, khởi công",
+    "example": "Construction work on the new regional headquarters will commence early next month.",
+    "topic": "Operations",
+    "addedDate": "2026-12-16"
+  },
+  {
+    "word": "Deduction",
+    "ipa": "/dɪˈdʌkʃn/",
+    "pos": "n",
+    "meaning": "Khoản khấu trừ",
+    "example": "Tax deductions will be automatically calculated and shown on your monthly payslip.",
+    "topic": "Finance",
+    "addedDate": "2026-12-16"
+  },
+  {
+    "word": "Liability",
+    "ipa": "/ˌlaɪəˈbɪləti/",
+    "pos": "n",
+    "meaning": "Trách nhiệm pháp lý, khoản nợ",
+    "example": "The company purchased additional commercial insurance to limit its legal liability.",
+    "topic": "Finance",
+    "addedDate": "2026-12-16"
   }
 ]
