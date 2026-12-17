@@ -772,5 +772,50 @@
     "example": "The company purchased additional commercial insurance to limit its legal liability.",
     "topic": "Finance",
     "addedDate": "2026-12-16"
+  },
+  {
+    "word": "Deficit",
+    "ipa": "/ˈdefɪsɪt/",
+    "pos": "n",
+    "meaning": "Sự thâm hụt",
+    "example": "The company must cut operational costs to reduce its budget deficit this fiscal year.",
+    "topic": "Finance",
+    "addedDate": "2026-12-17"
+  },
+  {
+    "word": "Reconcile",
+    "ipa": "/ˈrekənsaɪl/",
+    "pos": "v",
+    "meaning": "Đối chiếu, làm phù hợp",
+    "example": "The accounting department needs to reconcile the daily sales receipts with the bank statement.",
+    "topic": "Finance",
+    "addedDate": "2026-12-17"
+  },
+  {
+    "word": "Solicit",
+    "ipa": "/səˈlɪsɪt/",
+    "pos": "v",
+    "meaning": "Kêu gọi, thu thập (ý kiến)",
+    "example": "The director sent an email to solicit suggestions from team members regarding office improvements.",
+    "topic": "Business",
+    "addedDate": "2026-12-17"
+  },
+  {
+    "word": "Tentative",
+    "ipa": "/ˈtentətɪv/",
+    "pos": "adj",
+    "meaning": "Dự kiến, chưa chốt",
+    "example": "We have set a tentative date for the seminar pending confirmation from the keynote speaker.",
+    "topic": "Operations",
+    "addedDate": "2026-12-17"
+  },
+  {
+    "word": "Redundant",
+    "ipa": "/rɪˈdʌndənt/",
+    "pos": "adj",
+    "meaning": "Dư thừa, dự phòng",
+    "example": "The network engineer installed a redundant backup server to prevent data loss during power outages.",
+    "topic": "Tech",
+    "addedDate": "2026-12-17"
   }
 ]
