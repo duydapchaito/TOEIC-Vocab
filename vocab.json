@@ -817,5 +817,50 @@
     "example": "The network engineer installed a redundant backup server to prevent data loss during power outages.",
     "topic": "Tech",
     "addedDate": "2026-12-17"
+  },
+  {
+    "word": "Accommodate",
+    "ipa": "/əˈkɒm.ə.deɪt/",
+    "pos": "v",
+    "meaning": "Đáp ứng, chứa",
+    "example": "The new conference room can accommodate up to fifty participants.",
+    "topic": "Operations",
+    "addedDate": "2026-12-18"
+  },
+  {
+    "word": "Notify",
+    "ipa": "/ˈnəʊ.tɪ.faɪ/",
+    "pos": "v",
+    "meaning": "Thông báo",
+    "example": "Please notify the Human Resources department immediately if your contact details change.",
+    "topic": "Business",
+    "addedDate": "2026-12-18"
+  },
+  {
+    "word": "Lease",
+    "ipa": "/liːs/",
+    "pos": "n",
+    "meaning": "Hợp đồng thuê",
+    "example": "The company signed a three-year lease for the downtown office space.",
+    "topic": "Business",
+    "addedDate": "2026-12-18"
+  },
+  {
+    "word": "Exceed",
+    "ipa": "/ɪkˈsiːd/",
+    "pos": "v",
+    "meaning": "Vượt quá",
+    "example": "Quarterly sales figures are projected to exceed the original forecast.",
+    "topic": "Finance",
+    "addedDate": "2026-12-18"
+  },
+  {
+    "word": "Stipulate",
+    "ipa": "/ˈstɪp.jə.leɪt/",
+    "pos": "v",
+    "meaning": "Quy định",
+    "example": "The employment contract stipulates that all overtime must be pre-approved by a manager.",
+    "topic": "Business",
+    "addedDate": "2026-12-18"
   }
 ]
