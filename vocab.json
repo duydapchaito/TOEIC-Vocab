@@ -862,5 +862,50 @@
     "example": "The employment contract stipulates that all overtime must be pre-approved by a manager.",
     "topic": "Business",
     "addedDate": "2026-12-18"
+  },
+  {
+    "word": "Procure",
+    "ipa": "/prəˈkjʊər/",
+    "pos": "v",
+    "meaning": "Thu mua, mua sắm",
+    "example": "The purchasing department managed to procure the necessary office supplies at a discounted rate.",
+    "topic": "Operations",
+    "addedDate": "2026-12-19"
+  },
+  {
+    "word": "Contingency",
+    "ipa": "/kənˈtɪn.dʒən.si/",
+    "pos": "n",
+    "meaning": "Kế hoạch dự phòng, trường hợp bất ngờ",
+    "example": "The project manager developed a contingency plan in case the software launch faced unexpected delays.",
+    "topic": "Business",
+    "addedDate": "2026-12-19"
+  },
+  {
+    "word": "Comprehensive",
+    "ipa": "/ˌkɑːm.prəˈhen.sɪv/",
+    "pos": "adj",
+    "meaning": "Toàn diện, bao quát",
+    "example": "The human resources division prepared a comprehensive guide for all newly hired staff members.",
+    "topic": "Business",
+    "addedDate": "2026-12-19"
+  },
+  {
+    "word": "Retrieve",
+    "ipa": "/rɪˈtriːv/",
+    "pos": "v",
+    "meaning": "Truy xuất, khôi phục",
+    "example": "The IT technician was able to retrieve the missing financial records from the backup server.",
+    "topic": "Tech",
+    "addedDate": "2026-12-19"
+  },
+  {
+    "word": "Adhere",
+    "ipa": "/ədˈhɪər/",
+    "pos": "v",
+    "meaning": "Tuân thủ, gắn bó",
+    "example": "All factory workers must strictly adhere to safety regulations while operating heavy machinery.",
+    "topic": "Operations",
+    "addedDate": "2026-12-19"
   }
 ]
