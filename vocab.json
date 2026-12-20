@@ -907,5 +907,50 @@
     "example": "All factory workers must strictly adhere to safety regulations while operating heavy machinery.",
     "topic": "Operations",
     "addedDate": "2026-12-19"
+  },
+  {
+    "word": "Consecutive",
+    "ipa": "/kənˈsekjətɪv/",
+    "pos": "adj",
+    "meaning": "Liên tiếp",
+    "example": "The company reported record earnings for the third consecutive quarter.",
+    "topic": "Business",
+    "addedDate": "2026-12-20"
+  },
+  {
+    "word": "Portfolio",
+    "ipa": "/pɔːrtˈfoʊlioʊ/",
+    "pos": "n",
+    "meaning": "Danh mục đầu tư",
+    "example": "Our financial advisor suggested diversifying the investment portfolio to minimize risk.",
+    "topic": "Finance",
+    "addedDate": "2026-12-20"
+  },
+  {
+    "word": "Designate",
+    "ipa": "/ˈdezɪɡneɪt/",
+    "pos": "v",
+    "meaning": "Chỉ định, bổ nhiệm",
+    "example": "Management will designate a new project manager before the end of the week.",
+    "topic": "Operations",
+    "addedDate": "2026-12-20"
+  },
+  {
+    "word": "Endorse",
+    "ipa": "/ɪnˈdɔːrs/",
+    "pos": "v",
+    "meaning": "Tán thành, ủng hộ",
+    "example": "The committee voted unanimously to endorse the revised corporate budget.",
+    "topic": "Business",
+    "addedDate": "2026-12-20"
+  },
+  {
+    "word": "Credential",
+    "ipa": "/krəˈdenʃl/",
+    "pos": "n",
+    "meaning": "Thông tin xác thực, chứng chỉ",
+    "example": "Employees must enter their network credentials to access the internal database.",
+    "topic": "Tech",
+    "addedDate": "2026-12-20"
   }
 ]
