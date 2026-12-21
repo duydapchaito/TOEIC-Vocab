@@ -952,5 +952,50 @@
     "example": "Employees must enter their network credentials to access the internal database.",
     "topic": "Tech",
     "addedDate": "2026-12-20"
+  },
+  {
+    "word": "Tenant",
+    "ipa": "/ˈten.ənt/",
+    "pos": "n",
+    "meaning": "Người thuê (nhà, văn phòng)",
+    "example": "All tenants are required to pay their rent by the first day of each month.",
+    "topic": "Operations",
+    "addedDate": "2026-12-21"
+  },
+  {
+    "word": "Turnover",
+    "ipa": "/ˈtɜːnˌəʊ.vər/",
+    "pos": "n",
+    "meaning": "Doanh số, tỷ lệ luân chuyển nhân sự",
+    "example": "High employee turnover can significantly increase recruitment costs for the company.",
+    "topic": "Business",
+    "addedDate": "2026-12-21"
+  },
+  {
+    "word": "Surplus",
+    "ipa": "/ˈsɜː.pləs/",
+    "pos": "n",
+    "meaning": "Số lượng thặng dư, dư thừa",
+    "example": "The company plans to invest its budget surplus into research and development.",
+    "topic": "Finance",
+    "addedDate": "2026-12-21"
+  },
+  {
+    "word": "Premises",
+    "ipa": "/ˈprem.ɪ.sɪz/",
+    "pos": "n",
+    "meaning": "Cơ sở, khuôn viên (văn phòng, nhà máy)",
+    "example": "Visitors must present identification before entering the factory premises.",
+    "topic": "Operations",
+    "addedDate": "2026-12-21"
+  },
+  {
+    "word": "Modify",
+    "ipa": "/ˈmɒd.ɪ.faɪ/",
+    "pos": "v",
+    "meaning": "Chỉnh sửa, thay đổi nhẹ",
+    "example": "The software engineer had to modify the program code to resolve the system error.",
+    "topic": "Tech",
+    "addedDate": "2026-12-21"
   }
 ]
