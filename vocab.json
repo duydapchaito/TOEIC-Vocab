@@ -997,5 +997,50 @@
     "example": "The software engineer had to modify the program code to resolve the system error.",
     "topic": "Tech",
     "addedDate": "2026-12-21"
+  },
+  {
+    "word": "Unveil",
+    "ipa": "/ʌnˈveɪl/",
+    "pos": "v",
+    "meaning": "Ra mắt, tiết lộ",
+    "example": "The tech company is scheduled to unveil its newest software application at the annual convention.",
+    "topic": "Tech",
+    "addedDate": "2026-12-22"
+  },
+  {
+    "word": "Overdue",
+    "ipa": "/ˌoʊvərˈduː/",
+    "pos": "adj",
+    "meaning": "Quá hạn",
+    "example": "Our accounting department sent a reminder regarding the payment that is two weeks overdue.",
+    "topic": "Finance",
+    "addedDate": "2026-12-22"
+  },
+  {
+    "word": "Curtail",
+    "ipa": "/kɜːrˈteɪl/",
+    "pos": "v",
+    "meaning": "Cắt giảm, rút ngắn",
+    "example": "The executive committee decided to curtail travel expenditures until quarterly earnings recover.",
+    "topic": "Business",
+    "addedDate": "2026-12-22"
+  },
+  {
+    "word": "Reputable",
+    "ipa": "/ˈrepjətəbl/",
+    "pos": "adj",
+    "meaning": "Có uy tín, đáng tin cậy",
+    "example": "We recommend hiring a reputable catering company for the upcoming corporate banquet.",
+    "topic": "Operations",
+    "addedDate": "2026-12-22"
+  },
+  {
+    "word": "Amenity",
+    "ipa": "/əˈmenəti/",
+    "pos": "n",
+    "meaning": "Tiện nghi, tiện ích",
+    "example": "The office complex provides several amenities, including a fitness center and on-site cafeteria.",
+    "topic": "Operations",
+    "addedDate": "2026-12-22"
   }
 ]
