@@ -1042,5 +1042,50 @@
     "example": "The office complex provides several amenities, including a fitness center and on-site cafeteria.",
     "topic": "Operations",
     "addedDate": "2026-12-22"
+  },
+  {
+    "word": "Evaluate",
+    "ipa": "/ɪˈvæl.ju.eɪt/",
+    "pos": "v",
+    "meaning": "Đánh giá",
+    "example": "The committee will evaluate all job applications by the end of the week.",
+    "topic": "Business",
+    "addedDate": "2026-12-23"
+  },
+  {
+    "word": "Supervise",
+    "ipa": "/ˈsuː.pɚ.vaɪz/",
+    "pos": "v",
+    "meaning": "Giám sát",
+    "example": "Ms. Garcia will supervise the new factory project starting next Monday.",
+    "topic": "Operations",
+    "addedDate": "2026-12-23"
+  },
+  {
+    "word": "Remittance",
+    "ipa": "/rɪˈmɪt.əns/",
+    "pos": "n",
+    "meaning": "Sự chuyển tiền",
+    "example": "Please include the order number with your bank remittance.",
+    "topic": "Finance",
+    "addedDate": "2026-12-23"
+  },
+  {
+    "word": "Restructure",
+    "ipa": "/ˌriːˈstrʌk.tʃɚ/",
+    "pos": "v",
+    "meaning": "Tái cấu trúc",
+    "example": "The board voted to restructure the department to cut operating costs.",
+    "topic": "Business",
+    "addedDate": "2026-12-23"
+  },
+  {
+    "word": "Migration",
+    "ipa": "/maɪˈɡreɪ.ʃən/",
+    "pos": "n",
+    "meaning": "Sự chuyển đổi hệ thống",
+    "example": "The IT team completed the cloud migration over the weekend without downtime.",
+    "topic": "Tech",
+    "addedDate": "2026-12-23"
   }
 ]
