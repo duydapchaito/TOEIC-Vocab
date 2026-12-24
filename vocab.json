@@ -1087,5 +1087,50 @@
     "example": "The IT team completed the cloud migration over the weekend without downtime.",
     "topic": "Tech",
     "addedDate": "2026-12-23"
+  },
+  {
+    "word": "Incur",
+    "ipa": "/ɪnˈkɜːr/",
+    "pos": "v",
+    "meaning": "Gánh chịu, phát sinh (chi phí)",
+    "example": "Clients will incur an additional fee if the payment is made after the due date.",
+    "topic": "Finance",
+    "addedDate": "2026-12-24"
+  },
+  {
+    "word": "Attire",
+    "ipa": "/əˈtaɪər/",
+    "pos": "n",
+    "meaning": "Trang phục",
+    "example": "All employees are required to wear professional business attire during corporate events.",
+    "topic": "Business",
+    "addedDate": "2026-12-24"
+  },
+  {
+    "word": "Deposit",
+    "ipa": "/dɪˈpɒzɪt/",
+    "pos": "n",
+    "meaning": "Tiền đặt cọc",
+    "example": "A ten percent deposit is required to reserve the conference room for your event.",
+    "topic": "Finance",
+    "addedDate": "2026-12-24"
+  },
+  {
+    "word": "Breach",
+    "ipa": "/briːtʃ/",
+    "pos": "n",
+    "meaning": "Sự vi phạm",
+    "example": "Failing to deliver the goods on time constituted a breach of contract.",
+    "topic": "Business",
+    "addedDate": "2026-12-24"
+  },
+  {
+    "word": "Obsolete",
+    "ipa": "/ˌɒb.səˈliːt/",
+    "pos": "adj",
+    "meaning": "Lỗi thời",
+    "example": "The IT department recommended replacing the obsolete hardware to improve network security.",
+    "topic": "Tech",
+    "addedDate": "2026-12-24"
   }
 ]
