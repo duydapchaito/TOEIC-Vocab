@@ -1132,5 +1132,50 @@
     "example": "The IT department recommended replacing the obsolete hardware to improve network security.",
     "topic": "Tech",
     "addedDate": "2026-12-24"
+  },
+  {
+    "word": "Productivity",
+    "ipa": "/ˌprɒdʌkˈtɪvəti/",
+    "pos": "n",
+    "meaning": "Năng suất",
+    "example": "The new management software significantly boosted overall office productivity.",
+    "topic": "Operations",
+    "addedDate": "2026-12-25"
+  },
+  {
+    "word": "Interim",
+    "ipa": "/ˈɪntərɪm/",
+    "pos": "adj",
+    "meaning": "Tạm thời, lâm thời",
+    "example": "She was appointed as the interim director while the board searched for a permanent replacement.",
+    "topic": "Business",
+    "addedDate": "2026-12-25"
+  },
+  {
+    "word": "Franchise",
+    "ipa": "/ˈfræntʃaɪz/",
+    "pos": "n",
+    "meaning": "Nhượng quyền thương mại",
+    "example": "The company plans to open ten new franchise locations across the region next year.",
+    "topic": "Business",
+    "addedDate": "2026-12-25"
+  },
+  {
+    "word": "Subsidy",
+    "ipa": "/ˈsʌbsədi/",
+    "pos": "n",
+    "meaning": "Tiền trợ cấp, sự trợ giá",
+    "example": "The government introduced a financial subsidy to encourage green technology adoption.",
+    "topic": "Finance",
+    "addedDate": "2026-12-25"
+  },
+  {
+    "word": "Utilize",
+    "ipa": "/ˈjuːtəlaɪz/",
+    "pos": "v",
+    "meaning": "Tận dụng, sử dụng",
+    "example": "The development team will utilize the new cloud platform to improve system stability.",
+    "topic": "Tech",
+    "addedDate": "2026-12-25"
   }
 ]
