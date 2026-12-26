@@ -1177,5 +1177,50 @@
     "example": "The development team will utilize the new cloud platform to improve system stability.",
     "topic": "Tech",
     "addedDate": "2026-12-25"
+  },
+  {
+    "word": "Outsource",
+    "ipa": "/ˈaʊt.sɔːrs/",
+    "pos": "v",
+    "meaning": "Thuê ngoài",
+    "example": "The company decided to outsource its IT support to lower operational expenses.",
+    "topic": "Operations",
+    "addedDate": "2026-12-26"
+  },
+  {
+    "word": "Merchandise",
+    "ipa": "/ˈmɜːr.tʃən.daɪz/",
+    "pos": "n",
+    "meaning": "Hàng hóa",
+    "example": "All damaged merchandise must be returned to the distribution center within 14 days.",
+    "topic": "Operations",
+    "addedDate": "2026-12-26"
+  },
+  {
+    "word": "Depreciate",
+    "ipa": "/dɪˈpriː.ʃi.eɪt/",
+    "pos": "v",
+    "meaning": "Giảm giá trị, khấu hao",
+    "example": "Company vehicles usually depreciate significantly during their first three years of use.",
+    "topic": "Finance",
+    "addedDate": "2026-12-26"
+  },
+  {
+    "word": "Benchmark",
+    "ipa": "/ˈbentʃ.mɑːrk/",
+    "pos": "n",
+    "meaning": "Tiêu chuẩn đối sánh",
+    "example": "The quarterly report will serve as a benchmark for evaluating future quarterly performance.",
+    "topic": "Business",
+    "addedDate": "2026-12-26"
+  },
+  {
+    "word": "Patron",
+    "ipa": "/ˈpeɪ.trən/",
+    "pos": "n",
+    "meaning": "Khách hàng quen",
+    "example": "The boutique offers special promotional discounts to its loyal patrons.",
+    "topic": "Business",
+    "addedDate": "2026-12-26"
   }
 ]
