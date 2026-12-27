@@ -1222,5 +1222,50 @@
     "example": "The boutique offers special promotional discounts to its loyal patrons.",
     "topic": "Business",
     "addedDate": "2026-12-26"
+  },
+  {
+    "word": "Shortage",
+    "ipa": "/ˈʃɔːrtɪdʒ/",
+    "pos": "n",
+    "meaning": "Sự thiếu hụt",
+    "example": "The factory experienced a delay in production due to a sudden shortage of raw materials.",
+    "topic": "Operations",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "word": "Assessment",
+    "ipa": "/əˈsesmənt/",
+    "pos": "n",
+    "meaning": "Sự đánh giá",
+    "example": "The manager completed the annual performance assessment for all team members.",
+    "topic": "Business",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "word": "Expansion",
+    "ipa": "/ɪkˈspænʃn/",
+    "pos": "n",
+    "meaning": "Sự mở rộng",
+    "example": "The company announced its expansion into overseas markets next quarter.",
+    "topic": "Business",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "word": "Precaution",
+    "ipa": "/prɪˈkɔːʃn/",
+    "pos": "n",
+    "meaning": "Sự phòng ngừa, biện pháp đề phòng",
+    "example": "Employees must follow all safety precautions when operating heavy machinery.",
+    "topic": "Operations",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "word": "Speculate",
+    "ipa": "/ˈspekjuleɪt/",
+    "pos": "v",
+    "meaning": "Suy đoán, đầu cơ",
+    "example": "Financial analysts speculate that stock prices will rise after the product launch.",
+    "topic": "Finance",
+    "addedDate": "2026-12-27"
   }
 ]
