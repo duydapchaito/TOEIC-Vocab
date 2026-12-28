@@ -1267,5 +1267,50 @@
     "example": "Financial analysts speculate that stock prices will rise after the product launch.",
     "topic": "Finance",
     "addedDate": "2026-12-27"
+  },
+  {
+    "word": "Venue",
+    "ipa": "/ˈvenjuː/",
+    "pos": "n",
+    "meaning": "Địa điểm tổ chức",
+    "example": "The hotel was selected as the venue for the annual international conference.",
+    "topic": "Business",
+    "addedDate": "2026-12-28"
+  },
+  {
+    "word": "Assemble",
+    "ipa": "/əˈsembl/",
+    "pos": "v",
+    "meaning": "Lắp ráp, tập hợp",
+    "example": "Workers assemble the machinery components carefully on the production line.",
+    "topic": "Operations",
+    "addedDate": "2026-12-28"
+  },
+  {
+    "word": "Renovate",
+    "ipa": "/ˈrenəveɪt/",
+    "pos": "v",
+    "meaning": "Cải tạo, sửa sang",
+    "example": "The company plans to renovate its main office building next month.",
+    "topic": "Operations",
+    "addedDate": "2026-12-28"
+  },
+  {
+    "word": "Clarify",
+    "ipa": "/ˈklærəfaɪ/",
+    "pos": "v",
+    "meaning": "Làm rõ, giải thích rõ",
+    "example": "Please send an email to clarify the payment terms before signing the contract.",
+    "topic": "Business",
+    "addedDate": "2026-12-28"
+  },
+  {
+    "word": "Brochure",
+    "ipa": "/ˈbrəʊʃə(r)/",
+    "pos": "n",
+    "meaning": "Cuốn sách nhỏ quảng cáo",
+    "example": "We distributed the new product brochure to clients during the trade fair.",
+    "topic": "Business",
+    "addedDate": "2026-12-28"
   }
 ]
