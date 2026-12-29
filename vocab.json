@@ -1312,5 +1312,50 @@
     "example": "We distributed the new product brochure to clients during the trade fair.",
     "topic": "Business",
     "addedDate": "2026-12-28"
+  },
+  {
+    "word": "Transaction",
+    "ipa": "/trænˈzæk.ʃən/",
+    "pos": "n",
+    "meaning": "Giao dịch",
+    "example": "You will receive a confirmation email as soon as the online transaction is complete.",
+    "topic": "Finance",
+    "addedDate": "2026-12-29"
+  },
+  {
+    "word": "Applicant",
+    "ipa": "/ˈæp.lɪ.kənt/",
+    "pos": "n",
+    "meaning": "Ứng viên, người nộp đơn",
+    "example": "The hiring manager will interview the most qualified applicant tomorrow morning.",
+    "topic": "Business",
+    "addedDate": "2026-12-29"
+  },
+  {
+    "word": "Incorporate",
+    "ipa": "/ɪnˈkɔː.pər.eɪt/",
+    "pos": "v",
+    "meaning": "Kết hợp, hợp nhất",
+    "example": "We decided to incorporate user feedback into the final product design.",
+    "topic": "Operations",
+    "addedDate": "2026-12-29"
+  },
+  {
+    "word": "Prioritize",
+    "ipa": "/praɪˈɒr.ɪ.taɪz/",
+    "pos": "v",
+    "meaning": "Ưu tiên",
+    "example": "Staff members should prioritize tasks based on their upcoming deadlines.",
+    "topic": "Operations",
+    "addedDate": "2026-12-29"
+  },
+  {
+    "word": "Discontinue",
+    "ipa": "/ˌdɪs.kənˈtɪn.juː/",
+    "pos": "v",
+    "meaning": "Ngừng sản xuất, gián đoạn",
+    "example": "The manufacturer decided to discontinue the older software model next month.",
+    "topic": "Tech",
+    "addedDate": "2026-12-29"
   }
 ]
