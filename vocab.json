@@ -1357,5 +1357,50 @@
     "example": "The manufacturer decided to discontinue the older software model next month.",
     "topic": "Tech",
     "addedDate": "2026-12-29"
+  },
+  {
+    "word": "Requisition",
+    "ipa": "/ˌrek.wəˈzɪʃ.ən/",
+    "pos": "n",
+    "meaning": "Đơn yêu cầu vật tư",
+    "example": "The department manager submitted a requisition for new office supplies.",
+    "topic": "Operations",
+    "addedDate": "2026-12-30"
+  },
+  {
+    "word": "Collateral",
+    "ipa": "/kəˈlæt.ər.əl/",
+    "pos": "n",
+    "meaning": "Tài sản thế chấp",
+    "example": "The bank requested additional collateral before approving the commercial loan.",
+    "topic": "Finance",
+    "addedDate": "2026-12-30"
+  },
+  {
+    "word": "Commission",
+    "ipa": "/kəˈmɪʃ.ən/",
+    "pos": "n",
+    "meaning": "Tiền hoa hồng",
+    "example": "Sales representatives receive a ten percent commission on every contract signed.",
+    "topic": "Business",
+    "addedDate": "2026-12-30"
+  },
+  {
+    "word": "Headquarters",
+    "ipa": "/ˌhedˈkwɔː.təz/",
+    "pos": "n",
+    "meaning": "Trụ sở chính",
+    "example": "The board members met at the regional headquarters to discuss the quarterly financial reports.",
+    "topic": "Operations",
+    "addedDate": "2026-12-30"
+  },
+  {
+    "word": "Dividend",
+    "ipa": "/ˈdɪv.ɪ.dend/",
+    "pos": "n",
+    "meaning": "Cổ tức",
+    "example": "Shareholders will receive an annual dividend based on the company's net profits.",
+    "topic": "Finance",
+    "addedDate": "2026-12-30"
   }
 ]
