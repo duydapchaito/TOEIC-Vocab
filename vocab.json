@@ -1402,5 +1402,32 @@
     "example": "Shareholders will receive an annual dividend based on the company's net profits.",
     "topic": "Finance",
     "addedDate": "2026-12-30"
+  },
+  {
+    "word": "Overhead",
+    "ipa": "/ˈoʊvərhed/",
+    "pos": "n",
+    "meaning": "Chi phí vận hành (cố định)",
+    "example": "The company managed to reduce its overhead expenses by moving to a smaller office space.",
+    "topic": "Finance",
+    "addedDate": "2026-12-31"
+  },
+  {
+    "word": "Diagnostic",
+    "ipa": "/ˌdaɪəɡˈnɑːstɪk/",
+    "pos": "adj",
+    "meaning": "Chẩn đoán (lỗi/bệnh)",
+    "example": "The IT technician ran a diagnostic program to identify the cause of the network error.",
+    "topic": "Tech",
+    "addedDate": "2026-12-31"
+  },
+  {
+    "word": "Default",
+    "ipa": "/dɪˈfɔːlt/",
+    "pos": "n",
+    "meaning": "Cài đặt mặc định",
+    "example": "If no printer is specified, the application will automatically print to the default device.",
+    "topic": "Tech",
+    "addedDate": "2026-12-31"
   }
 ]
