@@ -1429,5 +1429,23 @@
     "example": "If no printer is specified, the application will automatically print to the default device.",
     "topic": "Tech",
     "addedDate": "2026-12-31"
+  },
+  {
+    "word": "Replenish",
+    "ipa": "/rɪˈplenɪʃ/",
+    "pos": "v",
+    "meaning": "Bổ sung, làm đầy lại",
+    "example": "The warehouse manager instructed the staff to replenish the stock before the weekend sale.",
+    "topic": "Operations",
+    "addedDate": "2027-01-01"
+  },
+  {
+    "word": "Preliminary",
+    "ipa": "/prɪˈlɪmɪneri/",
+    "pos": "adj",
+    "meaning": "Sơ bộ, ban đầu",
+    "example": "The preliminary findings of the market research will be presented at tomorrow's meeting.",
+    "topic": "Business",
+    "addedDate": "2027-01-01"
   }
 ]
