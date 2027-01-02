@@ -1447,5 +1447,23 @@
     "example": "The preliminary findings of the market research will be presented at tomorrow's meeting.",
     "topic": "Business",
     "addedDate": "2027-01-01"
+  },
+  {
+    "word": "Voucher",
+    "ipa": "/ˈvaʊ.tʃər/",
+    "pos": "n",
+    "meaning": "Phiếu quà tặng, chứng từ",
+    "example": "Please present this voucher at the reception desk to claim your discount.",
+    "topic": "Finance",
+    "addedDate": "2027-01-02"
+  },
+  {
+    "word": "Briefing",
+    "ipa": "/ˈbriː.fɪŋ/",
+    "pos": "n",
+    "meaning": "Buổi họp ngắn, sự phổ biến thông tin",
+    "example": "The manager held a brief morning briefing to outline the goals for the new project.",
+    "topic": "Operations",
+    "addedDate": "2027-01-02"
   }
 ]
